@@ -1,0 +1,12 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+django-cors-headers
+celery
+redis
+psycopg[binary]
+reportlab
+Pillow
+gunicorn
+whitenoise
