@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Samarth University ERP
 
 A full-stack university ERP: **React + TypeScript** frontend, **Django REST Framework** backend, PostgreSQL, Celery/Redis.
@@ -97,3 +98,6 @@ This is a strong foundation, not a certified product. Items you should handle:
 - Move JWT storage from `localStorage` to httpOnly cookies if your threat model requires it; add 2FA for admin accounts.
 - Review the grading rules in `apps/exams/services.py` (pass = 40% overall and 40% of external; 10-point scale) against your university ordinance.
 - Not included: payroll/accounting, biometric devices, multi-university tenancy, video LMS.
+=======
+# Samarth-University-ERP
+>>>>>>> 1c61c24cd786efdfa9948677d0ee3f3f8dc72921
