@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Samarth University ERP
 
 A full-stack university ERP: **React + TypeScript** frontend, **Django REST Framework** backend, PostgreSQL, Celery/Redis.
@@ -100,4 +100,4 @@ This is a strong foundation, not a certified product. Items you should handle:
 - Not included: payroll/accounting, biometric devices, multi-university tenancy, video LMS.
 =======
 # Samarth-University-ERP
->>>>>>> 1c61c24cd786efdfa9948677d0ee3f3f8dc72921
+
